@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://incellderm-costa-rica.pages.dev/sitemap.xml
